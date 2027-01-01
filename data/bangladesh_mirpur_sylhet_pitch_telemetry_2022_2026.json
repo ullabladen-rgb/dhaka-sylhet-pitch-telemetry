@@ -1,0 +1,60 @@
+{
+  "dataset_id": "bangladesh_mirpur_sylhet_pitch_telemetry_2022_2026",
+  "cluster_id": "BD-Cluster-1",
+  "region": "Bangladesh",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 5,
+  "records": [
+    {
+      "venue": "Sher-e-Bangla National Stadium",
+      "region": "Mirpur, Dhaka",
+      "matches_logged": 54,
+      "avg_1st_inn_t20": 148.6,
+      "spin_wkt_share_pct": 56.4,
+      "avg_turn_deg": 3.85,
+      "evening_humidity_pct": 78,
+      "surface_profile": "Low-Bounce Black Clay"
+    },
+    {
+      "venue": "Sylhet International Cricket Stadium",
+      "region": "Sylhet",
+      "matches_logged": 32,
+      "avg_1st_inn_t20": 166.2,
+      "spin_wkt_share_pct": 41.2,
+      "avg_turn_deg": 2.42,
+      "evening_humidity_pct": 81,
+      "surface_profile": "True-Carry Hill Loam"
+    },
+    {
+      "venue": "Sylhet Outer Ground (Academy)",
+      "region": "Sylhet",
+      "matches_logged": 18,
+      "avg_1st_inn_t20": 159.4,
+      "spin_wkt_share_pct": 44.8,
+      "avg_turn_deg": 2.68,
+      "evening_humidity_pct": 83,
+      "surface_profile": "Firm Grass-Trimmed Turf"
+    },
+    {
+      "venue": "BKSP Ground 3",
+      "region": "Savar, Dhaka",
+      "matches_logged": 24,
+      "avg_1st_inn_t20": 151.3,
+      "spin_wkt_share_pct": 52.1,
+      "avg_turn_deg": 3.4,
+      "evening_humidity_pct": 76,
+      "surface_profile": "Dry Subcontinental Clay"
+    },
+    {
+      "venue": "Fatullah Khan Shaheb Osman Ali",
+      "region": "Narayanganj",
+      "matches_logged": 14,
+      "avg_1st_inn_t20": 154.0,
+      "spin_wkt_share_pct": 49.5,
+      "avg_turn_deg": 3.12,
+      "evening_humidity_pct": 77,
+      "surface_profile": "Medium-Pace Alluvial"
+    }
+  ]
+}
